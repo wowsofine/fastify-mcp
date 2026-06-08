@@ -10,6 +10,9 @@
   "repository": {
     "url": "https://github.com/haroldadmin/fastify-mcp"
   },
+  "bugs": {
+    "url": "https://github.com/haroldadmin/fastify-mcp/issues"
+  },
   "license": "Apache-2.0",
   "keywords": [
     "fastify",
